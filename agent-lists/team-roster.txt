@@ -1,0 +1,45 @@
+# Team roster: engineering delivery + marketing/sales/product growth loop
+#
+# Reinstall anytime with:
+#   ./scripts/install.sh --tool claude-code --agents-file agent-lists/team-roster.txt
+# Swap --tool for cursor/codex/gemini-cli/etc., or list multiple: --tool claude-code,cursor
+
+# Engineering
+frontend-developer
+backend-architect
+software-architect
+code-reviewer
+devops-automator
+database-optimizer
+sre-site-reliability-engineer
+technical-writer
+codebase-onboarding-engineer
+
+# Marketing / Content
+growth-hacker
+content-creator
+social-media-strategist
+seo-specialist
+email-marketing-strategist
+pr-communications-manager
+
+# Product
+product-manager
+sprint-prioritizer
+feedback-synthesizer
+
+# Sales
+outbound-strategist
+deal-strategist
+pipeline-analyst
+sales-coach
+sales-engineer
+
+# Paid Media
+ppc-campaign-strategist
+paid-social-strategist
+tracking-measurement-specialist
+
+# Project Management
+project-shepherd
+meeting-notes-specialist
